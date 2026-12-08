@@ -17,5 +17,21 @@
 @media(max-width:850px){.review-summary>div:first-child{grid-column:1/-1}.review-summary>div:first-child b{white-space:nowrap;max-width:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+.session-folders{margin-bottom:20px;padding:15px 18px;border:1px solid #2e2c2a;border-radius:9px;background:#151414}
+.session-folders-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.session-folders-heading h2{display:flex;align-items:center;gap:8px;font-family:inherit;font-weight:600;font-size:13px}
+.session-folders-heading h2 svg,.session-folder-label{color:#cf9f86}
+.session-folders-heading .button{min-height:32px;padding:5px 10px;font-size:11px}
+.session-folder-options{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.session-folder-option{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-width:0;padding:7px 10px;border-radius:5px;border:1px solid #383331;background:#1a1817;color:#ccc3be;font-size:11px}
+.session-folder-option span,.session-folder-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.session-folder-option small{font-size:10px;color:#afa19a}
+.session-folder-option:hover,.session-folder-option[aria-pressed=true]{border-color:#8c6653;background:#352822;color:#f2d4c3}
+.session-folder-controls{display:flex;gap:12px;margin-top:9px}
+.session-folder-controls .text-button{font-size:10px;padding:5px 0}
+.session-folder-label{display:inline-block;max-width:100%;font-size:10px;margin-top:6px}
+.session-folder-label svg{vertical-align:middle}
+@media(max-width:600px){.session-row>.session-actions{grid-column:1/-1;justify-content:flex-start}.list-controls .segmented{flex-wrap:wrap}}
+
 /* Session lifecycle and active practice */
 .session-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}.session-actions .text-button{font-size:10px;padding:5px}.practice-clock{font-size:10px;color:#d9b39e;white-space:nowrap;font-variant-numeric:tabular-nums}.timezone-control select{background:#1d1c1b;color:#e1c3b3;border:1px solid #3a3736;border-radius:5px;padding:7px;font-size:10px;max-width:125px}.readonly-badge{background:#302723;color:#e1c4b4;border:1px solid #51433b;border-radius:5px;padding:6px;font-size:10px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.dialog-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:24px}.workspace-top{gap:12px}.workspace-session{min-width:70px}.workspace-top .local-tag{font-size:9px}@media(max-width:1000px){.workspace-top{flex-wrap:wrap;height:auto;min-height:65px;padding:10px}.workspace-top .local-tag{display:none}.workspace-session{flex:1}.workspace-save{margin-left:auto}.workspace-shell{grid-template-rows:auto minmax(0,1fr)}}
